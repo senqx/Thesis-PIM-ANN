@@ -5,7 +5,8 @@ Master's research by **Artashes Atanesyan**.
 **[Read the thesis (PDF)](thesis/short-thesis.pdf)** ·
 [Markdown version](thesis/short-thesis.md) ·
 [Research questions](docs/CONTRIBUTION_PLAN.md) ·
-[Validation record](docs/VALIDATION.md)
+[Validation record](docs/VALIDATION.md) ·
+[Research status and evidence policy](docs/RESEARCH_STATUS.md)
 
 **Review status:** the accounting review found no remaining conceptual blocker.
 [PR #1](https://github.com/senqx/Thesis-PIM-ANN/pull/1) was merged into `main`;
